@@ -1,0 +1,234 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./bootstrap-5.3.6-dist/css/bootstrap.css">
+  <link rel="stylesheet" href="style.css">
+  <title>W-Estudiantes</title>
+ </head>
+ <body class="p-2 d-flex bg-principal">
+    <nav class="wpx-60 bg-white d-flex flex-column justify-content-between h-100 p-2 align-items-center position-fixed">
+        <img width="40px" src="img/Logo2.svg" alt="">
+        <div class="d-flex flex-column gap-4">
+            <img width="25px" src="img/Inicio.svg" alt="">
+            <img width="25px" src="img/Alumnos.svg" alt="">
+            <img width="25px" src="img/Materias.svg" alt="">
+            <img width="25px" src="img/Calendarios.svg" alt="">
+            <img width="25px" src="img/Notificaciones.svg" alt="">
+        </div>
+        <div class="d-flex flex-column gap-3">
+            <img width="30px" src="img/Apuntes.svg" alt="">
+            <img width="40px" src="img/Cleia.svg" alt="">
+        </div>
+    </nav>
+
+    <div class="contenedor-p w-100 gap-4">
+        <header class="w-100 hpx-60 d-flex align-items-center justify-content-end gap-3">
+            <h6>Joe Garcia</h6>
+            <img width="30px" height="30px" class="border border-primary rounded-pill" src="" alt="">
+        </header>
+
+        <!-- main -->
+        <main class="d-flex gap-4 justify-content-center">
+
+            <!-- Contenedor de la izquierda -->
+            <div class="left d-grid gap-4">
+                <div class="Alumnos-left rounded-3"></div>
+
+                <!-- contenedor del top -->
+                <div class="gap-3 d-flex">
+
+                    <!-- Grafica de torta -->
+                    <article class="w-50 d-grid align-items-center justify-content-center">
+                        <img width="150px" src="img/Gafica.svg" alt="">
+
+                        <!-- Contenedor labels -->
+                        <div class="d-flex gap-4 align-items-center justify-content-center">
+
+                            <!-- labels izquierda -->
+                            <div class="">
+                                <div class="d-flex gap-2 mt-4">
+                                    <div class="circle rounded-pill bg-dark"></div>
+                                    <h5>Rosa Gil</h5>
+                                </div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <div class="circle rounded-pill bg-dark"></div>
+                                    <h5>Rosa Gil</h5>
+                                </div>
+                            </div>
+
+                            <!-- labels derecha -->
+                            <div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <div class="circle rounded-pill bg-dark"></div>
+                                    <h5>Rosa Gil</h5>
+                                </div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <div class="circle rounded-pill bg-dark"></div>
+                                    <h5>Rosa Gil</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Top 3 estudiantes -->
+                    <article class="d-grid w-50 gap-3">
+                        <h4>Top 3 estudiantes</h4>
+
+                        <!-- estudiantes del top -->
+                        <div class="hpx-70 p-3 bg-white d-flex justify-content-between align-items-center rounded-3">
+                            <div class="d-flex gap-4">
+                                <img width="15px" src="img/Corona.svg" alt="">
+                                <div>
+                                    <h5>Rosa Gil</h5>
+                                    <h6>Promedio: 90%</h6>
+                                </div>
+                            </div>
+                            <img width="25px" src="img/Incremento.svg" alt="">
+                        </div>
+                        <div class="hpx-70 p-3 bg-white d-flex justify-content-between align-items-center rounded-3">
+                            <div class="d-flex gap-4">
+                                <img width="15px" src="img/Corona.svg" alt="">
+                                <div>
+                                    <h5>Rosa Gil</h5>
+                                    <h6>Promedio: 90%</h6>
+                                </div>
+                            </div>
+                            <img width="25px" src="img/Disminuyo.svg" alt="">
+                        </div>
+                        <div class="hpx-70 p-3 bg-white d-flex justify-content-between align-items-center rounded-3">
+                            <div class="d-flex gap-4">
+                                <img width="15px" src="img/Corona.svg" alt="">
+                                <div>
+                                    <h5>Rosa Gil</h5>
+                                    <h6>Promedio: 90%</h6>
+                                </div>
+                            </div>
+                            <img width="25px" src="img/Incremento.svg" alt="">
+                        </div>
+                    </article>
+
+                <!-- Intro de la tabla -->
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4>estudiantes</h4>
+                    <div class="d-flex justify-content-between gap-2">
+                        <button class="btn rounded-2 border-AGG p-2">+ Agregar</button>
+                        <button class="btn rounded-2 border-DEL p-2">- Eliminar</button>
+                    </div>
+                </div>
+
+                <!-- Tabla de estudiantes -->
+                <table class="table">
+                    <thead class="azul-Binix color-light">
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Correo</th>
+                            <th>Entregas</th>
+                            <th>Desempeño</th>
+                            <th>Promedio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>1</th>
+                            <th> <h6>Rosa Marina Gil Torres</h6> </th>
+                            <th> <h6>RosaMarinaG@gmail.com</h6> </th>
+                            <th> <h6>5 / 5</h6> </th>
+                            <th> <h6>Sobresaliente</h6> </th>
+                            <th>90%</th>
+                        </tr>
+                        <tr>
+                            <th>2</th>
+                            <th> <h6>Juan José Álvarez Bustamante</h6> </th>
+                            <th> <h6>JJoseB@gmail.com</h6> </th>
+                            <th> <h6>5 / 5</h6> </th>
+                            <th> <h6>Excelente</h6> </th>
+                            <th>88%</th>
+                        </tr>
+                        <tr>
+                            <th>3</th>
+                            <th> <h6>Alberto Jesus Perez Gil</h6> </th>
+                            <th> <h6>JAlbert1@gmail.com</h6> </th>
+                            <th> <h6>5 / 5</h6> </th>
+                            <th> <h6>Excelente</h6> </th>
+                            <th>83%</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Contenedor de la derecha -->
+            <div class="right d-grid h-100 align-items-center gap-4">
+
+                <!-- Mensajes -->
+                <div class="d-grid gap-3">
+                    <div class="w-100 rounded-2 bg-white p-2">
+                        <h4 class="border-bottom border-2 border-dark p-1">Mensajes</h4>
+
+                        <!-- Remitente -->
+                        <div class="d-flex gap-2">
+                            <img src="" alt="">
+                            <h5>Rosa Gil</h5>
+                        </div>
+
+                        <!-- Mensaje -->
+                        <p>Profesor, quería agradecerle por la forma en que ha explicado los temas últimamente. Me ha ayudado a conectar muchos conceptos que antes me costaba entender, especialmente en los últimos ejercicios.</p>
+                        <h6>Hace 2 dias a las 9:45 pm</h6>
+                    </div>
+                </div>
+                
+                <!-- Alumnos -->
+                <div class="d-grid gap-3">
+                    <div class="w-100 rounded-2 azul-Binix text-white p-2">
+                        <h4 class="border-bottom border-2 border-white p-1">Alumnos</h4>
+
+                        <div class="alumnos d-grid gap-4">
+
+                            <!-- Alumno 1 -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img width="30px" src="img/Cleia.svg" alt="">
+                                    <div>
+                                        <h6>Rosa Gil</h5>
+                                        <h6>Cursando / 35A</h6>
+                                    </div>
+                                </div>
+                                <img width="25px" src="img/Cleia.svg" alt="">
+                            </div>
+
+                            <!-- Alumno 2 -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img width="30px" src="img/Cleia.svg" alt="">
+                                    <div>
+                                        <h6>Rosa Gil</h5>
+                                        <h6>Cursando / 35A</h6>
+                                    </div>
+                                </div>
+                                <img width="25px" src="img/Cleia.svg" alt="">
+                            </div>
+
+                            <!-- Alumno 3 -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img width="30px" src="img/Cleia.svg" alt="">
+                                    <div>
+                                        <h6>Rosa Gil</h5>
+                                        <h6>Cursando / 35A</h6>
+                                    </div>
+                                </div>
+                                <img width="25px" src="img/Cleia.svg" alt="">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+ </body>
+ </html>
